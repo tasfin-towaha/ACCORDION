@@ -1,0 +1,16 @@
+.accordion{
+    width: 500px;
+    height: 50px;
+    background-color: rgb(219, 217, 217);
+    cursor: pointer;
+}
+
+.accordion:hover {
+    background-color: rgb(179, 175, 175);
+}
+
+.slide {
+    padding: 0px 15px;
+    display: none;
+    overflow: hidden;
+}
